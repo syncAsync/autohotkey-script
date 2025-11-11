@@ -50,18 +50,14 @@ $Numpad6::NumpadDot
 $Numpad1::Delete
 
 $Numpad2::Home
-$NumpadDown::Send '{Blind}{Home}'
+$*NumpadDown::Send '{Blind}{Home}'
 
 $Numpad3::PgUp
-$NumpadPgDn::Send '{Blind}{PgUp}'
+$*NumpadPgDn::Send '{Blind}{PgUp}'
 
 ; --- Numpad 하단 (0, .) 재매핑 ---
 $Numpad0::End
-$NumpadIns::Send '{Blind}{End}'
+$*NumpadIns::Send '{Blind}{End}'
 
 $NumpadDot::PgDn
-$NumpadDel::Send '{Blind}{PgDn}'
-
-;$NumpadIns::+End
-;$*Numpad0::Send '{Blind}{End}'
-;$+Numpad0::Send '{Blind}+{End}'
+$*NumpadDel::Send '{Blind}{PgDn}'
